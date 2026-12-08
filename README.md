@@ -1,12 +1,10 @@
-
-
 # 🌐 Sondos Mohamed Gafar | Personal Portfolio
 
 A modern, responsive personal portfolio showcasing my background, technical projects, research, skills, and experience in **Artificial Intelligence, Machine Learning, and Software Engineering**.
 
 Built with **HTML, CSS, and JavaScript**, the website provides an interactive experience with responsive layouts, light/dark themes, and detailed project showcases.
 
-### 🔗 [View Live Portfolio](https://sondosgafar.github.io/sondos-mohamed.github.io/)
+### 🔗 [View Live Portfolio](https://sondosgafar.github.io/)
 
 ## ✨ Features
 
@@ -145,7 +143,7 @@ python -m http.server 8000
 
 Then visit:
 
-http://localhost:8000
+[http://localhost:8000](http://localhost:8000)
 
 ## 🌍 Deployment
 
@@ -153,11 +151,11 @@ The portfolio is deployed using **GitHub Pages**, providing public access to the
 
 **Live Website:**
 
-https://sondosgafar.github.io/sondos-mohamed.github.io/
+[https://sondosgafar.github.io/](https://sondosgafar.github.io/)
 
 **Source Code:**
 
-https://github.com/SondosGafar/sondos-mohamed.github.io
+[https://github.com/SondosGafar/sondos-mohamed.github.io](https://github.com/SondosGafar/sondos-mohamed.github.io)
 
 ## 👩‍💻 About Me
 
@@ -171,7 +169,7 @@ I focus on developing end-to-end intelligent systems that combine advanced AI ca
 
 ## 📬 Connect
 
-- 🌐 **Portfolio:** [Live Website](https://sondosgafar.github.io/sondos-mohamed.github.io/)
+- 🌐 **Portfolio:** [Live Website](https://sondosgafar.github.io/)
 - 💻 **GitHub:** [SondosGafar](https://github.com/SondosGafar)
 - 📧 **Email:** sondosgafar@gmail.com
 
