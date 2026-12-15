@@ -2654,7 +2654,7 @@ function buildOtherProjects() {
       { key: p.links.docs, label: "Docs", icon: ICON_DOCS },
       { key: p.links.srs, label: "SRS", icon: ICON_SRS },
       { key: p.links.sdd, label: "SDD", icon: ICON_SDD },
-      { key: p.links.presentation, label: "Presentation", icon: ICON_PRES },
+      { key: p.links.presentation, label: p.gallery === "skybound" ? "Flowboard" : "Presentation", icon: ICON_PRES },
       { key: p.links.demo, label: "Demo", icon: ICON_DEMO },
       { key: p.links.simulation, label: "Simulation", icon: ICON_SIM }
     ];
